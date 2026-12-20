@@ -523,6 +523,16 @@
             "tags": ["concept_art"],
             "tools": "Clip Studio Paint, Illustrator, Photoshop",
             "caption": "Shoebox packaging design for L.L. Bean's iconic Bean Boot box"
+        },
+
+        {
+            "id": "nasa-rfc",
+            "title": "Regenerative Fuel Cell Experience",
+            "year": 2026,
+            "tools": "Unity, C#, Blender",
+            "folder": "nasa-rfc",
+            "file": "RFC_Screencap1.webp",
+            "project_page": "nasa-rfc.html"
         }
     ],
 
@@ -532,7 +542,7 @@
         "mass-audubon-poster",
         "project-hail-mary",
         "planetary-collision",
-        "self-portrait-rockwell"
+        "nasa-rfc"
     ],
 
     "main_gallery": [
@@ -541,6 +551,6 @@
         { "id": "halocline-environment", "focus": "center" },
         { "id": "planetary-collision", "focus": "center" },
         { "id": "project-hail-mary",     "focus": "right", "zoom": 1.4 },
-        { "id": "self-portrait-rockwell",  "focus": "45% center",  "zoom": 1.5 }
+        { "id": "nasa-rfc",  "focus": "50% center",  "zoom": 1 }
     ]
 }

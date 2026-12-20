@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regenerative Fuel Cell Experience | Bridget Knight</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/project.css">
+    <link rel="icon" href="assets/favicon.webp">
+    <script src="scripts/theme.js" defer></script>
+    <script src="scripts/cursor_trail.js"></script>
+    <script src="scripts/footer.js" defer></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+
+<body data-theme="light">
+    <div id="center">
+        <header>
+            <div id="navbar"></div>
+            <script src="scripts/navbar.js" defer></script>
+        </header>
+
+        <article class="project_page">
+
+            <!-- ── VIDEO HERO ──────────────────────────────────── -->
+
+            <div class="project_showcase">
+                <div class="showcase_main showcase_video">
+                    <iframe
+                        src="https://www.youtube.com/embed/2x4238py3Ng?autoplay=1&mute=1&loop=1&playlist=2x4238py3Ng&controls=0&playsinline=1&modestbranding=1&rel=0"
+                        title="Regenerative fuel cell experience demo"
+                        style="width:100%; aspect-ratio:16/9; border:0; display:block;"
+                        loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="autoplay; encrypted-media; picture-in-picture">
+                    </iframe>
+                </div>
+                <div class="video_footer">
+                    <p class="showcase_caption">Demo video of the interactive experience — Unity, Blender</p>
+                </div>
+            </div>
+
+            <!-- ── HEADER ─────────────────────────────────────── -->
+            <div class="project_content">
+                <h1 class="project_title">regenerative fuel cell experience</h1>
+                <p class="project_meta">Unity · C# · Blender · NASA Glenn Research Center, 2026</p>
+
+                <p class="project_intro">
+                    An interactive visualization of the regenerative fuel cell (RFC) and its role in powering a lunar base, built for the RFC researchers at NASA Glenn to show to stakeholders, other researchers, and general audiences. The experience places the RFC within the wider Artemis architecture and lets viewers experience how it keeps a moon base running through the lunar night. I was the only developer on the project, from storyboard to final build, as an intern in the GVIS lab.
+                </p>
+            </div>
+
+            <!-- ── THE PROBLEM / GOAL ──────────────────────────── -->
+            <div class="project_content">
+                <h2 class="project_section_heading">Goal</h2>
+                <p class="project_reflection">
+
+                    The RFC is an integral piece of the proposed lunar base architecture, converting water into hydrogen and oxygen to store energy during the lunar day and running the reaction in reverse to produce power during the lunar night. As such, it is a necessity to communicate its importance and the significance of the research currently being conducted. The interactive experience is intended for researchers presenting at events, stakeholders, and non-technical audiences.
+                </p>
+            </div>
+
+           <!-- ── STORYBOARDS ─────────────────────────────────── -->
+            <div class="project_content">
+                <h2 class="project_section_heading">Storyboards</h2>
+ 
+                <p style="margin-bottom: 2rem;" class="showcase_caption">Click an image to get a closer look.</p>
+ 
+                <!-- TODO: swap in your three storyboard filenames, and reorder if you
+                     want a different sequence. Clicking any image opens the lightbox,
+                     and the arrows step through all three. -->
+                <div class="process_grid process_grid--single">
+                    <figure>
+                        <img src="assets/nasa-rfc/RFC_storyboard_no_UI.webp"
+                             alt="Storyboard without UI">
+                        <figcaption>Storyboard without UI</figcaption>
+                    </figure>
+                </div>
+ 
+                <div class="process_grid">
+                    <figure>
+                        <img src="assets/nasa-rfc/RFC_storyboard_complete.webp"
+                             alt="Storyboard with UI">
+                        <figcaption>Storyboard with UI</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/nasa-rfc/RFC_storyboard_base.webp"
+                             alt="Storyboard with values">
+                        <figcaption>Storyboard without values</figcaption>
+                    </figure>
+                </div>
+ 
+                <p class="project_reflection">
+                    I started with a storyboard and wrote documentation for it before sending it to the RFC researchers, who gave feedback that shaped the final experience. The storyboard was also shared with other teams at the center.
+                    <!-- TODO: add one sentence on what the researchers' feedback changed, if you remember. -->
+                </p>
+            </div>
+
+            <!-- ── HOW IT WORKS ────────────────────────────────── -->
+            <div class="project_content">
+                <h2 class="project_section_heading">The Experience</h2>
+
+                <p class="project_reflection">
+                    The sun's position comes from real data by time and day, and everything else is scripted animation driven by that clock. Moving time changes whether the RFC is converting water into hydrogen and oxygen or running the reaction back to produce power. Four indicator lights show whether the VSAT or the RFC is charging or supplying power, and the habitat lights and street lamps switch between night and day. Once the environment and controls are introduced, viewers can plug and unplug a lunar terrain vehicle (LTV) to see how it changes the load on the RFC.
+                </p>
+
+                <div class="process_grid">
+                    <figure>
+                        <img src="assets/nasa-rfc/RFC_Screencap3.webp"
+                             alt="Establishing shot of the Moon from space">
+                        <figcaption>Establishing shot of the Moon from space</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/nasa-rfc/RFC_Screencap1.webp"
+                             alt="The interactive sandbox mode of the lunar base environment, showing the LPU, habitat, and RFC">
+                        <figcaption>Start of interactive sandbox mode</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/nasa-rfc/RFC_Screencap2.webp"
+                             alt="A zoomed out view of the lunar base environment, showing the VSAT, habitat, and RFC">
+                        <figcaption>Zoomed out view of environment</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <!-- ── TECHNICAL WORK ──────────────────────────────── -->
+            <div class="project_content">
+                <h2 class="project_section_heading">Technical Work</h2>
+
+                <p class="project_reflection">
+                    I had not used Unity before this internship, so I built the project while learning it, with C++ as my closest prior language. I wrote the custom C# scripts that drive the experience, including the sun rotating around a point to simulate the lunar day, the charging management procedure as a function of time, and the informational callouts. In Blender, I adapted existing CAD models for the narrative and added a diegetic interface to the VSAT base that shows what's happening inside the lunar power unit housing the RFC. The build targets WebGL and a standalone executable, with the standalone build currently as the main one, designed to be portable for use in different settings.
+                </p>
+
+                <p class="project_reflection">
+                    I also wrote a Blender Python script that automates retopology of lunar rock scans from JPL's astromaterials collection, so the Moon Base environment could use real rock models at a size that runs in real time.
+                </p>
+            </div>
+
+            <!-- ── OUTCOMES ────────────────────────────────────── -->
+            <div class="project_content">
+                <h2 class="project_section_heading">Where It Went</h2>
+
+                <p class="project_reflection">
+                    I edited the demo video for use in presentations, including a hyperwall presentation at AGU given by one of the RFC researchers. I also presented the project to the XR community of interest at NASA Glenn, and the lab featured it in its internship spotlight.
+                </p>
+            </div>
+
+            <!-- ── NAV ────────────────────────────────────────── -->
+            <nav class="project_nav">
+                <a href="index.html#featured_project" class="link_float" style="color:black">< back to front page</a>
+                <a href="art.html" class="link_float" style="color:black">all work ></a>
+            </nav>
+
+        </article>
+
+    <div id="footer_container"></div>
+    </div>
+    <script>
+        (function() {
+            const processImgs = Array.from(
+                document.querySelectorAll('.process_grid img')
+            );
+            if (!processImgs.length) return;
+
+            processImgs.forEach((img, i) => {
+                img.addEventListener('click', () => openProcessLightbox(i));
+            });
+
+            function openProcessLightbox(index) {
+                const overlay = document.createElement('div');
+                overlay.className = 'gallery_lightbox_overlay active';
+                overlay.innerHTML = `
+                    <span class="gallery_lightbox_arrow left">&#8592;</span>
+                    <div class="gallery_lightbox_container">
+                        <span class="gallery_lightbox_close">&times;</span>
+                        <img src="" alt="">
+                        <figcaption></figcaption>
+                    </div>
+                    <span class="gallery_lightbox_arrow right">&#8594;</span>
+                `;
+                document.body.appendChild(overlay);
+
+                const lightboxImg     = overlay.querySelector('img');
+                const lightboxCaption = overlay.querySelector('figcaption');
+
+                function loadImage(i) {
+                    const source = processImgs[i];
+                    lightboxImg.classList.add('fading');
+                    setTimeout(() => {
+                        lightboxImg.src = source.src;
+                        lightboxImg.alt = source.alt;
+                        lightboxCaption.textContent = source.alt;
+                        lightboxImg.onload = () => lightboxImg.classList.remove('fading');
+                    }, 250);
+                }
+
+                function closeOverlay() {
+                    overlay.remove();
+                    document.removeEventListener('keydown', onKey);
+                }
+
+                overlay.addEventListener('click', e => {
+                    if (!e.target.closest('.gallery_lightbox_container') &&
+                        !e.target.closest('.gallery_lightbox_arrow')) closeOverlay();
+                });
+
+                overlay.querySelector('.gallery_lightbox_arrow.left').addEventListener('click', e => {
+                    e.stopPropagation();
+                    index = (index - 1 + processImgs.length) % processImgs.length;
+                    loadImage(index);
+                });
+
+                overlay.querySelector('.gallery_lightbox_arrow.right').addEventListener('click', e => {
+                    e.stopPropagation();
+                    index = (index + 1) % processImgs.length;
+                    loadImage(index);
+                });
+
+                overlay.querySelector('.gallery_lightbox_close').addEventListener('click', e => {
+                    e.stopPropagation();
+                    closeOverlay();
+                });
+
+                function onKey(e) {
+                    if      (e.key === 'ArrowRight') { index = (index + 1) % processImgs.length; loadImage(index); }
+                    else if (e.key === 'ArrowLeft')  { index = (index - 1 + processImgs.length) % processImgs.length; loadImage(index); }
+                    else if (e.key === 'Escape')     { closeOverlay(); }
+                }
+                document.addEventListener('keydown', onKey);
+
+                loadImage(index);
+            }
+        })();
+    </script>
+</body>
+</html>
