@@ -433,7 +433,7 @@ header {
     position: relative;
     padding-left: 1rem;
     margin-bottom: 0.5rem;
-    font-size: clamp(0.2rem, 1.32vw, 1.5rem);
+    font-size: clamp(0.2rem, 1.32vw, 1.4rem);
 }
 
 #splash_text ul {
