@@ -538,7 +538,7 @@
 
     "featured": [
         "black-hole-sim",
-        "halocline-environment",
+        "solar-prominences-editorial-space",
         "mass-audubon-poster",
         "project-hail-mary",
         "planetary-collision",
@@ -546,11 +546,11 @@
     ],
 
     "main_gallery": [
+        { "id": "nasa-rfc",  "focus": "50% center",  "zoom": 1 },
+        { "id": "solar-prominences-editorial-space", "focus": "top" },
         { "id": "black-hole-sim",    "focus": "45% center" },
-        { "id": "mass-audubon-poster", "focus": "top" },
-        { "id": "halocline-environment", "focus": "center" },
         { "id": "planetary-collision", "focus": "center" },
-        { "id": "project-hail-mary",     "focus": "right", "zoom": 1.4 },
-        { "id": "nasa-rfc",  "focus": "50% center",  "zoom": 1 }
+        { "id": "mass-audubon-poster", "focus": "top" },
+        { "id": "project-hail-mary",     "focus": "right", "zoom": 1.4 }
     ]
 }
